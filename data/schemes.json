@@ -1,0 +1,579 @@
+[
+  {
+    "id": "bisp_kafaalat",
+    "name": "Benazir Kafaalat (BISP)",
+    "category": "cash support",
+    "benefit": "Regular cash support; confirm the current amount with BISP",
+    "rules": {
+      "all": [
+        {
+          "field": "household.receives_bisp",
+          "op": "eq",
+          "value": false
+        },
+        {
+          "field": "member.gender",
+          "op": "eq",
+          "value": "female"
+        },
+        {
+          "field": "member.age",
+          "op": "gte",
+          "value": 18
+        }
+      ]
+    },
+    "needs_official_check": true,
+    "official_check_note": "Only BISP can decide, using its household survey score. Its page gives a cut-off of 32, or 37 with a disabled family member (approved in 2021). It states no age or marital-status rule.",
+    "documents": [
+      "CNIC",
+      "Mobile number registered in her name",
+      "Family details and children's B-Forms"
+    ],
+    "how_to_apply": "Complete the survey at the Benazir Registration Centre in your BISP tehsil office",
+    "deadline": null,
+    "source_url": "https://bisp.gov.pk/Detail/YTgzNjkxM2YtN2ViMC00MjA5LWI0MDMtNzM4ZWJmMGVlNzc5",
+    "verification": "secondary",
+    "last_checked": "2026-12-20"
+  },
+  {
+    "id": "taleemi_wazaif",
+    "name": "Benazir Taleemi Wazaif",
+    "category": "education",
+    "benefit": "Each quarter: primary Rs. 1,500 (boy) or 2,000 (girl); secondary Rs. 2,500 or 3,000; higher secondary Rs. 3,500 or 4,000",
+    "rules": {
+      "all": [
+        {
+          "field": "household.receives_bisp",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "field": "member.education_level",
+                  "op": "eq",
+                  "value": "primary"
+                },
+                {
+                  "field": "member.age",
+                  "op": "gte",
+                  "value": 4
+                },
+                {
+                  "field": "member.age",
+                  "op": "lte",
+                  "value": 12
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "field": "member.education_level",
+                  "op": "eq",
+                  "value": "secondary"
+                },
+                {
+                  "field": "member.age",
+                  "op": "gte",
+                  "value": 8
+                },
+                {
+                  "field": "member.age",
+                  "op": "lte",
+                  "value": 18
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "field": "member.education_level",
+                  "op": "eq",
+                  "value": "higher_secondary"
+                },
+                {
+                  "field": "member.age",
+                  "op": "gte",
+                  "value": 13
+                },
+                {
+                  "field": "member.age",
+                  "op": "lte",
+                  "value": 22
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "needs_official_check": false,
+    "official_check_note": "70 percent quarterly attendance is required.",
+    "documents": [
+      "Mother's CNIC",
+      "Child's B-Form/CRC",
+      "Admission slip verified by the school"
+    ],
+    "how_to_apply": "The mother visits a BISP office or enrolment camp with the child",
+    "deadline": null,
+    "source_url": "https://pass.gov.pk/Detail/ZmMzNmVmZDEtYjNhMC00NGZjLWI2NjAtMGE3YjNmZDZkYTky",
+    "verification": "official",
+    "last_checked": "2026-12-20"
+  },
+  {
+    "id": "nashonuma",
+    "name": "Benazir Nashonuma",
+    "category": "health and nutrition",
+    "benefit": "Each quarter: Rs. 3,500 for a pregnant woman or a boy under 2, Rs. 4,000 for a girl under 2",
+    "rules": {
+      "all": [
+        {
+          "field": "household.receives_bisp",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "field": "member.gender",
+                  "op": "eq",
+                  "value": "female"
+                },
+                {
+                  "field": "member.age",
+                  "op": "gte",
+                  "value": 18
+                },
+                {
+                  "field": "member.age",
+                  "op": "lte",
+                  "value": 59
+                },
+                {
+                  "field": "member.pregnant_or_lactating",
+                  "op": "eq",
+                  "value": true
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "field": "member.age_months",
+                  "op": "gte",
+                  "value": 0
+                },
+                {
+                  "field": "member.age_months",
+                  "op": "lte",
+                  "value": 23
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "needs_official_check": true,
+    "official_check_note": "The programme runs only in selected areas. Confirm it covers yours.",
+    "documents": [
+      "Mother's CNIC",
+      "Child's Family Registration Certificate (NADRA)",
+      "Child's immunisation card",
+      "Pregnancy screening from a registered health facility"
+    ],
+    "how_to_apply": "Ask the nearest BISP office for the Nashonuma centre",
+    "deadline": null,
+    "source_url": "https://bisp.gov.pk/Detail/YjAyMjI5ZDQtMTVkOC00YTNlLWE5NjctMjA1NTYwN2JhOTE3",
+    "verification": "official",
+    "last_checked": "2026-12-20"
+  },
+  {
+    "id": "hec_need_based",
+    "name": "HEC Need-Based Scholarship",
+    "category": "education",
+    "benefit": "University fee plus Rs. 6,000 per month",
+    "rules": {
+      "all": [
+        {
+          "field": "member.education_level",
+          "op": "eq",
+          "value": "undergraduate"
+        },
+        {
+          "field": "member.institution_type",
+          "op": "eq",
+          "value": "public"
+        },
+        {
+          "field": "member.self_finance",
+          "op": "eq",
+          "value": false
+        }
+      ]
+    },
+    "needs_official_check": true,
+    "official_check_note": "The university must be on HEC's list, and its committee assesses financial need. Document lists vary.",
+    "documents": [
+      "CNIC or B-Form",
+      "Income certificate or salary slip",
+      "Recent utility bills",
+      "University's scholarship form"
+    ],
+    "how_to_apply": "Apply through the university's Financial Aid Office",
+    "deadline": null,
+    "source_url": "https://www.hec.gov.pk/english/scholarshipsgrants/NBS/Pages/Eligibility-Criteria.aspx",
+    "verification": "official",
+    "last_checked": "2026-12-20"
+  },
+  {
+    "id": "peef_intermediate",
+    "name": "PEEF Intermediate Scholarship 2026-27",
+    "category": "education",
+    "benefit": "Intermediate scholarship; amount not confirmed",
+    "rules": {
+      "all": [
+        {
+          "field": "household.province",
+          "op": "eq",
+          "value": "punjab"
+        },
+        {
+          "field": "member.education_level",
+          "op": "eq",
+          "value": "higher_secondary"
+        },
+        {
+          "field": "member.matric_year",
+          "op": "eq",
+          "value": 2026
+        },
+        {
+          "field": "household.monthly_income",
+          "op": "lte",
+          "value": 100000
+        }
+      ]
+    },
+    "needs_official_check": true,
+    "official_check_note": "Only students on PEEF's shortlist of matric position holders can apply. The official PEEF site could not be opened, so confirm every rule there.",
+    "documents": [
+      "CNIC or B-Form",
+      "Matric result",
+      "Proof of parents' income",
+      "Form verified by the college"
+    ],
+    "how_to_apply": "Check the shortlist at peef.org.pk, then register online",
+    "deadline": "2027-01-29",
+    "source_url": "https://www.eduvision.edu.pk/scholarships/peef-announces-intermediate-scholarships-scholar-764",
+    "verification": "secondary",
+    "last_checked": "2026-12-20"
+  },
+  {
+    "id": "honhaar",
+    "name": "CM Punjab Honhaar Scholarship, Phase IV",
+    "category": "education",
+    "benefit": "Tuition fee at participating institutions",
+    "rules": {
+      "all": [
+        {
+          "field": "household.province",
+          "op": "eq",
+          "value": "punjab"
+        },
+        {
+          "field": "member.education_level",
+          "op": "eq",
+          "value": "undergraduate"
+        },
+        {
+          "field": "member.last_exam_percent",
+          "op": "gte",
+          "value": 60
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "field": "member.institution_type",
+                  "op": "eq",
+                  "value": "public"
+                },
+                {
+                  "field": "household.monthly_income",
+                  "op": "lt",
+                  "value": 350000
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "field": "member.institution_type",
+                  "op": "eq",
+                  "value": "private"
+                },
+                {
+                  "field": "household.monthly_income",
+                  "op": "lt",
+                  "value": 500000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "needs_official_check": true,
+    "official_check_note": "60 percent is the lowest threshold; most science programmes need 70 and MBBS/BDS needs 80.",
+    "documents": [
+      "CNIC",
+      "Matric certificate",
+      "Intermediate certificate",
+      "Punjab domicile",
+      "Income affidavit on e-stamp paper",
+      "Photograph",
+      "Enrollment details"
+    ],
+    "how_to_apply": "Apply at honhaarscholarship.punjabhec.gov.pk",
+    "deadline": "2026-11-09",
+    "source_url": "https://honhaarscholarship.punjabhec.gov.pk/",
+    "verification": "official",
+    "last_checked": "2026-12-20"
+  },
+  {
+    "id": "dhee_rani",
+    "name": "Punjab Dhee Rani Programme",
+    "category": "marriage support",
+    "benefit": "Rs. 200,000 for brides in the collective wedding",
+    "rules": {
+      "all": [
+        {
+          "field": "household.province",
+          "op": "eq",
+          "value": "punjab"
+        },
+        {
+          "field": "member.gender",
+          "op": "eq",
+          "value": "female"
+        },
+        {
+          "field": "member.age",
+          "op": "gte",
+          "value": 18
+        },
+        {
+          "field": "member.age",
+          "op": "lte",
+          "value": 40
+        },
+        {
+          "field": "member.planning_marriage",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "any": [
+            {
+              "field": "member.orphan",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "member.disability",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "member.parent_disability",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "member.destitute",
+              "op": "eq",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    "needs_official_check": true,
+    "official_check_note": "No dates for a current round were found. Call 1312. Applications may go to a ballot.",
+    "documents": [
+      "CNIC",
+      "Punjab domicile",
+      "Affidavit that the bride is unmarried and willing to take part"
+    ],
+    "how_to_apply": "Apply at cmp.punjab.gov.pk or call 1312",
+    "deadline": null,
+    "source_url": "https://punjab.gov.pk/node/6319",
+    "verification": "official",
+    "last_checked": "2026-12-20"
+  },
+  {
+    "id": "apni_chhat",
+    "name": "Apni Chhat Apna Ghar",
+    "category": "housing",
+    "benefit": "Housing loan for plot owners; confirm the current amount",
+    "rules": {
+      "all": [
+        {
+          "field": "household.province",
+          "op": "eq",
+          "value": "punjab"
+        },
+        {
+          "field": "member.age",
+          "op": "gte",
+          "value": 21
+        },
+        {
+          "field": "member.age",
+          "op": "lte",
+          "value": 60
+        },
+        {
+          "field": "member.household_head",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "field": "household.owns_plot",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "any": [
+            {
+              "all": [
+                {
+                  "field": "household.plot_area",
+                  "op": "eq",
+                  "value": "urban"
+                },
+                {
+                  "field": "household.plot_marla",
+                  "op": "lte",
+                  "value": 5
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "field": "household.plot_area",
+                  "op": "eq",
+                  "value": "rural"
+                },
+                {
+                  "field": "household.plot_marla",
+                  "op": "lte",
+                  "value": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "field": "household.nser_registered",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "needs_official_check": true,
+    "official_check_note": "Also requires a PMT score of 60 or less, no loan default and no criminal record. This is a loan, not a grant.",
+    "documents": [
+      "CNIC",
+      "Plot ownership papers"
+    ],
+    "how_to_apply": "Apply at acag.punjab.gov.pk or call 0800-09100",
+    "deadline": null,
+    "source_url": "https://acag.punjab.gov.pk/Layouts/EligibilityCriteria",
+    "verification": "official",
+    "last_checked": "2026-12-20"
+  },
+  {
+    "id": "pbm_education",
+    "name": "Pakistan Bait-ul-Mal Education Stipend",
+    "category": "education",
+    "benefit": "Fees paid directly to the institution",
+    "rules": {
+      "all": [
+        {
+          "field": "member.education_level",
+          "op": "in",
+          "value": [
+            "higher_secondary",
+            "undergraduate"
+          ]
+        },
+        {
+          "field": "member.institution_type",
+          "op": "eq",
+          "value": "public"
+        },
+        {
+          "field": "household.monthly_income",
+          "op": "lt",
+          "value": 74000
+        }
+      ]
+    },
+    "needs_official_check": true,
+    "official_check_note": "Self-financed and private-institute students and children of government employees cannot apply. Confirm which class levels are covered.",
+    "documents": [
+      "Application with address",
+      "CNIC or B-Form",
+      "Bonafide certificate signed by the head of the institution",
+      "Copies of educational certificates",
+      "Parents' affidavit",
+      "Fee slip or fee structure"
+    ],
+    "how_to_apply": "Get the Education Assistance form from pbm.gov.pk or the PBM district office",
+    "deadline": null,
+    "source_url": "https://pbm.gov.pk/projects.html",
+    "verification": "official",
+    "last_checked": "2026-12-20"
+  },
+  {
+    "id": "himmat_card",
+    "name": "Punjab Himmat Card",
+    "category": "disability support",
+    "benefit": "Rs. 10,500 quarterly stipend for needy persons with disabilities",
+    "rules": {
+      "all": [
+        {
+          "field": "household.province",
+          "op": "eq",
+          "value": "punjab"
+        },
+        {
+          "field": "member.disability",
+          "op": "eq",
+          "value": true
+        }
+      ]
+    },
+    "needs_official_check": true,
+    "official_check_note": "Also requires certification by Punjab Social Welfare, being unfit to work, no job, no recent Bait-ul-Mal, Zakat or BISP grant, and a PMT score of 45 or less.",
+    "documents": [
+      "CNIC",
+      "Disability certificate from Punjab Social Welfare"
+    ],
+    "how_to_apply": "Register at dpmis.punjab.gov.pk",
+    "deadline": null,
+    "source_url": "https://swd.punjab.gov.pk/himmatcard",
+    "verification": "official",
+    "last_checked": "2026-12-20"
+  }
+]

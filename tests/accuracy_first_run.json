@@ -1,0 +1,256 @@
+{
+  "total": {
+    "expected": 116,
+    "correct": 107,
+    "schemes_expected": 16,
+    "schemes_found": 14,
+    "missed": 9,
+    "wrong": 0,
+    "invented": 2,
+    "schemes_extra": 0,
+    "messages": 20,
+    "fully_correct_messages": 12
+  },
+  "messages": [
+    {
+      "id": "M01",
+      "expected": 18,
+      "correct": 18,
+      "missed": [],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 6,
+      "schemes_found": 6,
+      "schemes_extra": []
+    },
+    {
+      "id": "M02",
+      "expected": 5,
+      "correct": 5,
+      "missed": [],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 0,
+      "schemes_found": 0,
+      "schemes_extra": []
+    },
+    {
+      "id": "M03",
+      "expected": 6,
+      "correct": 4,
+      "missed": [
+        "household.monthly_income",
+        "a.gender"
+      ],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 0,
+      "schemes_found": 0,
+      "schemes_extra": []
+    },
+    {
+      "id": "M04",
+      "expected": 6,
+      "correct": 6,
+      "missed": [],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 0,
+      "schemes_found": 0,
+      "schemes_extra": []
+    },
+    {
+      "id": "M05",
+      "expected": 5,
+      "correct": 4,
+      "missed": [
+        "self.pregnant_or_lactating"
+      ],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 1,
+      "schemes_found": 0,
+      "schemes_extra": []
+    },
+    {
+      "id": "M06",
+      "expected": 7,
+      "correct": 7,
+      "missed": [],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 1,
+      "schemes_found": 1,
+      "schemes_extra": []
+    },
+    {
+      "id": "M07",
+      "expected": 5,
+      "correct": 5,
+      "missed": [],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 1,
+      "schemes_found": 1,
+      "schemes_extra": []
+    },
+    {
+      "id": "M08",
+      "expected": 5,
+      "correct": 4,
+      "missed": [
+        "a.gender"
+      ],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 1,
+      "schemes_found": 1,
+      "schemes_extra": []
+    },
+    {
+      "id": "M09",
+      "expected": 4,
+      "correct": 4,
+      "missed": [],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 1,
+      "schemes_found": 1,
+      "schemes_extra": []
+    },
+    {
+      "id": "M10",
+      "expected": 7,
+      "correct": 6,
+      "missed": [
+        "b.gender"
+      ],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 2,
+      "schemes_found": 1,
+      "schemes_extra": []
+    },
+    {
+      "id": "M11",
+      "expected": 8,
+      "correct": 8,
+      "missed": [],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 2,
+      "schemes_found": 2,
+      "schemes_extra": []
+    },
+    {
+      "id": "M12",
+      "expected": 6,
+      "correct": 6,
+      "missed": [],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 0,
+      "schemes_found": 0,
+      "schemes_extra": []
+    },
+    {
+      "id": "M13",
+      "expected": 6,
+      "correct": 6,
+      "missed": [],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 0,
+      "schemes_found": 0,
+      "schemes_extra": []
+    },
+    {
+      "id": "M14",
+      "expected": 4,
+      "correct": 4,
+      "missed": [],
+      "wrong": [],
+      "invented": [
+        "self.orphan=False"
+      ],
+      "schemes_expected": 1,
+      "schemes_found": 1,
+      "schemes_extra": []
+    },
+    {
+      "id": "M15",
+      "expected": 7,
+      "correct": 6,
+      "missed": [
+        "household.owns_plot"
+      ],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 0,
+      "schemes_found": 0,
+      "schemes_extra": []
+    },
+    {
+      "id": "M16",
+      "expected": 6,
+      "correct": 4,
+      "missed": [
+        "a.gender",
+        "b.gender"
+      ],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 0,
+      "schemes_found": 0,
+      "schemes_extra": []
+    },
+    {
+      "id": "M17",
+      "expected": 0,
+      "correct": 0,
+      "missed": [],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 0,
+      "schemes_found": 0,
+      "schemes_extra": []
+    },
+    {
+      "id": "M18",
+      "expected": 3,
+      "correct": 2,
+      "missed": [
+        "a.age"
+      ],
+      "wrong": [],
+      "invented": [
+        "son_1.age=4"
+      ],
+      "schemes_expected": 0,
+      "schemes_found": 0,
+      "schemes_extra": []
+    },
+    {
+      "id": "M19",
+      "expected": 6,
+      "correct": 6,
+      "missed": [],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 0,
+      "schemes_found": 0,
+      "schemes_extra": []
+    },
+    {
+      "id": "M20",
+      "expected": 2,
+      "correct": 2,
+      "missed": [],
+      "wrong": [],
+      "invented": [],
+      "schemes_expected": 0,
+      "schemes_found": 0,
+      "schemes_extra": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+google-genai>=3.12,<4
+httpx2
+pydantic>=2.14,<3
+python-dotenv>=1.2,<2
+reportlab>=5.1,<6
+streamlit>=1.68,<2

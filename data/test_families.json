@@ -1,0 +1,357 @@
+[
+  {
+    "id": "F01",
+    "description": "Demo: widow in Multan with three children, already on BISP",
+    "household": {
+      "province": "punjab",
+      "monthly_income": 25000,
+      "receives_bisp": true,
+      "owns_plot": false
+    },
+    "members": [
+      {
+        "id": "mother",
+        "gender": "female",
+        "age": 42,
+        "education_level": "none",
+        "household_head": true,
+        "pregnant_or_lactating": false,
+        "disability": false,
+        "planning_marriage": false
+      },
+      {
+        "id": "son",
+        "gender": "male",
+        "age": 20,
+        "education_level": "undergraduate",
+        "institution_type": "public",
+        "self_finance": false,
+        "last_exam_percent": 74,
+        "disability": false
+      },
+      {
+        "id": "daughter",
+        "gender": "female",
+        "age": 17,
+        "education_level": "higher_secondary",
+        "institution_type": "public",
+        "matric_year": 2026,
+        "pregnant_or_lactating": false,
+        "disability": false
+      },
+      {
+        "id": "younger_son",
+        "gender": "male",
+        "age": 10,
+        "education_level": "primary",
+        "disability": false
+      }
+    ],
+    "expected": {
+      "taleemi_wazaif:daughter": "may_qualify",
+      "taleemi_wazaif:younger_son": "may_qualify",
+      "hec_need_based:son": "check_official",
+      "peef_intermediate:daughter": "check_official",
+      "honhaar:son": "closed",
+      "bisp_kafaalat:mother": "not_match",
+      "apni_chhat:mother": "not_match"
+    }
+  },
+  {
+    "id": "F02",
+    "description": "Income just above the PEEF limit",
+    "household": {
+      "province": "punjab",
+      "monthly_income": 100001,
+      "receives_bisp": false
+    },
+    "members": [
+      {
+        "id": "student",
+        "gender": "male",
+        "age": 17,
+        "education_level": "higher_secondary",
+        "matric_year": 2026,
+        "institution_type": "public"
+      }
+    ],
+    "expected": {
+      "peef_intermediate:student": "not_match",
+      "pbm_education:student": "not_match"
+    }
+  },
+  {
+    "id": "F03",
+    "description": "Income exactly at the PEEF limit",
+    "household": {
+      "province": "punjab",
+      "monthly_income": 100000
+    },
+    "members": [
+      {
+        "id": "student",
+        "gender": "male",
+        "age": 17,
+        "education_level": "higher_secondary",
+        "matric_year": 2026
+      }
+    ],
+    "expected": {
+      "peef_intermediate:student": "check_official"
+    }
+  },
+  {
+    "id": "F04",
+    "description": "PEEF income not given",
+    "household": {
+      "province": "punjab"
+    },
+    "members": [
+      {
+        "id": "student",
+        "gender": "male",
+        "age": 17,
+        "education_level": "higher_secondary",
+        "matric_year": 2026
+      }
+    ],
+    "expected": {
+      "peef_intermediate:student": "need_info"
+    }
+  },
+  {
+    "id": "F05",
+    "description": "Self-finance university student",
+    "household": {
+      "province": "sindh"
+    },
+    "members": [
+      {
+        "id": "student",
+        "gender": "female",
+        "age": 19,
+        "education_level": "undergraduate",
+        "institution_type": "public",
+        "self_finance": true
+      }
+    ],
+    "expected": {
+      "hec_need_based:student": "not_match"
+    }
+  },
+  {
+    "id": "F06",
+    "description": "Orphan bride in Punjab",
+    "household": {
+      "province": "punjab"
+    },
+    "members": [
+      {
+        "id": "bride",
+        "gender": "female",
+        "age": 24,
+        "education_level": "none",
+        "planning_marriage": true,
+        "orphan": true
+      }
+    ],
+    "expected": {
+      "dhee_rani:bride": "check_official"
+    }
+  },
+  {
+    "id": "F07",
+    "description": "Orphan bride in Sindh",
+    "household": {
+      "province": "sindh"
+    },
+    "members": [
+      {
+        "id": "bride",
+        "gender": "female",
+        "age": 24,
+        "education_level": "none",
+        "planning_marriage": true,
+        "orphan": true
+      }
+    ],
+    "expected": {
+      "dhee_rani:bride": "not_match"
+    }
+  },
+  {
+    "id": "F08",
+    "description": "Bride aged 41",
+    "household": {
+      "province": "punjab"
+    },
+    "members": [
+      {
+        "id": "bride",
+        "gender": "female",
+        "age": 41,
+        "education_level": "none",
+        "planning_marriage": true,
+        "orphan": true
+      }
+    ],
+    "expected": {
+      "dhee_rani:bride": "not_match"
+    }
+  },
+  {
+    "id": "F09",
+    "description": "Baby of 12 months, family on BISP",
+    "household": {
+      "province": "punjab",
+      "receives_bisp": true
+    },
+    "members": [
+      {
+        "id": "baby",
+        "gender": "female",
+        "age": 1,
+        "education_level": "none",
+        "age_months": 12
+      },
+      {
+        "id": "toddler",
+        "gender": "male",
+        "age": 2,
+        "education_level": "none"
+      }
+    ],
+    "expected": {
+      "nashonuma:baby": "check_official",
+      "nashonuma:toddler": "not_match"
+    }
+  },
+  {
+    "id": "F10",
+    "description": "Pregnant woman on BISP",
+    "household": {
+      "province": "kp",
+      "receives_bisp": true
+    },
+    "members": [
+      {
+        "id": "mother",
+        "gender": "female",
+        "age": 28,
+        "education_level": "none",
+        "pregnant_or_lactating": true
+      }
+    ],
+    "expected": {
+      "nashonuma:mother": "check_official",
+      "bisp_kafaalat:mother": "not_match"
+    }
+  },
+  {
+    "id": "F11",
+    "description": "Urban 5 marla plot owner",
+    "household": {
+      "province": "punjab",
+      "owns_plot": true,
+      "plot_area": "urban",
+      "plot_marla": 5,
+      "nser_registered": true
+    },
+    "members": [
+      {
+        "id": "head",
+        "gender": "male",
+        "age": 45,
+        "education_level": "none",
+        "household_head": true
+      }
+    ],
+    "expected": {
+      "apni_chhat:head": "check_official"
+    }
+  },
+  {
+    "id": "F12",
+    "description": "Urban 7 marla plot is too large",
+    "household": {
+      "province": "punjab",
+      "owns_plot": true,
+      "plot_area": "urban",
+      "plot_marla": 7,
+      "nser_registered": true
+    },
+    "members": [
+      {
+        "id": "head",
+        "gender": "male",
+        "age": 45,
+        "education_level": "none",
+        "household_head": true
+      }
+    ],
+    "expected": {
+      "apni_chhat:head": "not_match"
+    }
+  },
+  {
+    "id": "F13",
+    "description": "Rural 7 marla plot is allowed",
+    "household": {
+      "province": "punjab",
+      "owns_plot": true,
+      "plot_area": "rural",
+      "plot_marla": 7,
+      "nser_registered": true
+    },
+    "members": [
+      {
+        "id": "head",
+        "gender": "male",
+        "age": 45,
+        "education_level": "none",
+        "household_head": true
+      }
+    ],
+    "expected": {
+      "apni_chhat:head": "check_official"
+    }
+  },
+  {
+    "id": "F14",
+    "description": "Person with a disability",
+    "household": {
+      "province": "punjab"
+    },
+    "members": [
+      {
+        "id": "applicant",
+        "gender": "male",
+        "age": 30,
+        "education_level": "none",
+        "disability": true
+      }
+    ],
+    "expected": {
+      "himmat_card:applicant": "check_official"
+    }
+  },
+  {
+    "id": "F15",
+    "description": "Woman not on BISP",
+    "household": {
+      "province": "balochistan",
+      "receives_bisp": false
+    },
+    "members": [
+      {
+        "id": "woman",
+        "gender": "female",
+        "age": 50,
+        "education_level": "none"
+      }
+    ],
+    "expected": {
+      "bisp_kafaalat:woman": "check_official"
+    }
+  }
+]
