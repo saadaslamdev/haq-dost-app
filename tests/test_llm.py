@@ -53,6 +53,10 @@ class GeminiTests(unittest.TestCase):
             self.assertEqual(llm.transcribe(data.getvalue()), "words" if sends else "")
             self.assertEqual(self.send.call_count, sends)
 
+    def test_hindi_script_is_rewritten_in_urdu(self):
+        self.send.side_effect = [reply("मेरी उम्र 30 साल है"), reply("میری عمر 30 سال ہے")]
+        self.assertEqual(llm.transcribe(b"not a wav"), "میری عمر 30 سال ہے")
+
     def test_problems_become_friendly_errors(self):
         def api(code, message="problem"):
             return errors.APIError(code, {"error": {"code": code, "message": message, "status": "X"}})
